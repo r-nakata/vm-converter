@@ -1,0 +1,16 @@
+# VM to Container Converter Dependencies
+
+# Core dependencies
+PyYAML>=6.0
+
+# Optional: For better QCOW2 handling
+# qemu.qmp>=0.0.3
+
+# Testing
+pytest>=7.0
+pytest-cov>=4.0
+
+# Development
+black>=23.0
+flake8>=6.0
+mypy>=1.0
